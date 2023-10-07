@@ -4,3 +4,4 @@
 예정 - DB I/O 최소화를 위한 Redis 사용<br/>
 예정 - JPA 한계 극복을 위한 MyBatis 도입<br/>
 예정 - 객체의 불변성을 위한 Builder 패턴 사용<br/>
+예정 - 조회 쿼리 성능 개선 (적절한 DB INDEX 설정)
