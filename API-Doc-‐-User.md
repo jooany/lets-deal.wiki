@@ -35,6 +35,7 @@
     ```
 
 ## 2. 로그인 API
+### Request
 
 - **엔드포인트:** `POST /api/v1/users/login`
 
@@ -64,7 +65,7 @@
     ```
 
 ## 3. 비밀번호 변경 API
-
+### Request
 - **엔드포인트:** `POST /api/v1/users/updatePw`
 
 - **Headers:**
@@ -97,6 +98,7 @@
 
 ## 4. 닉네임 변경 API
 
+### Request
 - **엔드포인트:** `POST /api/v1/users/updateNick`
 
 - **Headers:**
@@ -123,7 +125,7 @@
 
 ## 5. 토큰 발급 API
 
-
+### Request
 - **엔드포인트:** `POST /api/v1/users/tokens`
 
 - **Headers:**
@@ -143,7 +145,7 @@
 
 ## 6. 회원 탈퇴 API
 
-
+### Request
 - **엔드포인트:** `DELETE /api/v1/users`
 
 - **Headers:**
