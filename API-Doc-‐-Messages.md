@@ -1,5 +1,5 @@
 # 메시지 API
-## Common Request
+## 공통 요청
 - **Headers:**
   - `Authorization`: Bearer Token
 ## 1. 메시지 목록 조회 API
