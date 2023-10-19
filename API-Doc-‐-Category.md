@@ -1,6 +1,8 @@
 ## 1. 카테고리 목록 조회 API
 ### Request
 - **엔드포인트:** `GET "/api/v1/categories"`
+- **Headers:**
+  - `Authorization`: Bearer Token [AccessToken]
 
 ### Response
 - 성공 (200 OK)
