@@ -4,6 +4,13 @@
   - `Authorization`: Bearer Token [AccessToken]
 
 ## 1. 판매글 목록 조회 API
+- 전체 판매글 목록 조회
+- 판매 상태별 판매글 목록 조회
+- 검색 키워드별 판매글 목록 조회
+- 카테고리별 판매글 목록 조회
+- 특정 사용자의 판매글 목록 조회
+- 현재 사용자의 판매글 목록 조회
+- 현재 사용자가 가격제안한 판매글 목록 조회
 
 ### Request
 - **엔드포인트:** `GET /api/v1/sales`
@@ -15,7 +22,7 @@
     - `categoryId` (Long)
       - 카테고리 ID 입니다. 
     - `targetedUserName` (String)
-      - 판매자 희망 가격입니다.
+      - 특정 사용자의 로그인ID입니다.
     - `currentUserName` (String)
       - 현재 로그인한 사용자의 로그인ID입니다.
     - `isCurrentUserSale` (Boolean)
