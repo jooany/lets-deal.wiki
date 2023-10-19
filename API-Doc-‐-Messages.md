@@ -7,7 +7,7 @@
 ### Request
 - **엔드포인트:** `GET /api/v1/messages`
 
-#### Parameters
+- **Parameter:**
 - `page` (Integer, 선택)
   - 페이지 번호 (기본값: 0)
 
