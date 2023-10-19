@@ -7,7 +7,21 @@
 
 ### Request
 - **엔드포인트:** `GET /api/v1/sales`
-  
+- **Parameter:**
+    - `saleStatus` (String)
+      - 판매 상태입니다.
+    - `keyword` (String)
+      - 검색 키워드입니다. 
+    - `categoryId` (Long)
+      - 카테고리 ID 입니다. 
+    - `targetedUserName` (String)
+      - 판매자 희망 가격입니다.
+    - `currentUserName` (String)
+      - 현재 로그인한 사용자의 로그인ID입니다.
+    - `isCurrentUserSale` (Boolean)
+      - 현재 로그인한 사용자의 판매글 조회인지 아닌지를 나타냅니다.
+    - `isCurrentUserOfferedProposal` (Boolean)
+      - 현재 로그인한 사용자가 가격제안을 남긴 판매글 조회인지 아닌지를 나타냅니다.
 ### Response
 - 성공 (200 OK)
     ```json 
