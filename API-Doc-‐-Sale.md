@@ -1,5 +1,5 @@
 # 판매 API
-### 공통 요청
+### Common Request
 - **Headers:**
   - `Authorization`: Bearer Token [AccessToken]
 
