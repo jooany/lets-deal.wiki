@@ -5,13 +5,13 @@
 - 메시지 : [Messages](https://github.com/jooany/lets-deal/wiki/API-Doc-%E2%80%90-Messages) <br/>
 
 ## Application UI
-https://github.com/jooany/lets-deal/wiki/Application-UI
+[Application UI 링크](https://github.com/jooany/lets-deal/wiki/Application-UI)
 
 ## ERD
-https://github.com/jooany/lets-deal/wiki/ERD
+[ERD 링크](https://github.com/jooany/lets-deal/wiki/ERD)
 
 ## Technical Issue
-https://github.com/jooany/lets-deal/wiki/Technical-Issue
+[Technical Issue 링크](https://github.com/jooany/lets-deal/wiki/Technical-Issue)
 
-## Use case
-https://github.com/jooany/lets-deal/wiki/Use-Case
+## Usecase
+[Usecase 링크](https://github.com/jooany/lets-deal/wiki/Use-Case)
