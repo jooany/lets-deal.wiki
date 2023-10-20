@@ -13,5 +13,5 @@
 ## Technical Issue
 [Technical Issue 링크](https://github.com/jooany/lets-deal/wiki/Technical-Issue)
 
-## Usecase
-[Usecase 링크](https://github.com/jooany/lets-deal/wiki/Use-Case)
+## Use Case - 사용자 유스케이스
+[Use Case 링크](https://github.com/jooany/lets-deal/wiki/Use-Case)
