@@ -334,7 +334,7 @@
     }
     ```
 
-## 7. 판매글에 가격제안 삭제 API
+## 8. 판매글에 가격제안 거절 API
 ### Request
 - **엔드포인트:** `PATCH /api/v1/sales/{id}/proposals/{proposalId}`
 - **Parameter:**
